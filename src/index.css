@@ -1,0 +1,4 @@
+/* Minimal global resets; main design system lives in App.css */
+html {
+  scroll-behavior: smooth;
+}
